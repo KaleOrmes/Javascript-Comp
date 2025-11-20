@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script defer src="javascript.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div id="container">
+        <div class="box" id="square1"></div>
+        <div class="box" id="square2"></div>
+        <div class="box" id="square3"></div>
+    </div>
+    <div id="buttons">
+        <button class="button" onclick="changeColor('square1')">Change Color 1</button>
+        <button class="button" onclick="changeColor('square2')">Change Color 2</button>
+        <button class="button" onclick="changeColor('square3')">Change Color 3</button>
+    </div>
+
+    <div id="grid">
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+        <div class="grid-item"></div>
+    </div>
+    <br>
+    <div>
+        <button id="stop" class="button" onclick="endLoop()">Stop Generating Colors</button>
+    </div>
+    <br>
+    <span>Change Speed(# milliseconds inbewteen each change of color):</span>
+    <div id="speedChange">
+        <input type="number" id="speed" step="1" min="1" max="1000">
+        <button id="setSpeed">Set Speed & start loop!</button>
+    </div>
+</body>
+</html>
